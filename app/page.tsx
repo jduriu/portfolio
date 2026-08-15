@@ -2,7 +2,7 @@
 
 import Fade from "@/components/Fade";
 import GlassPane from "@/components/Glass";
-import SelfPortrait from "@/images/SelfPortrait.jpeg";
+import SelfPortrait from "../public/images/SelfPortrait.jpeg";
 import Image from "next/image";
 import { motion } from "framer-motion"
 

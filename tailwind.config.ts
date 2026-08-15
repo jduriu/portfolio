@@ -1,6 +1,6 @@
 import type { Config } from 'tailwindcss'
 
-const config: Config = {
+export default {
   content: [
     './pages/**/*.{js,ts,jsx,tsx,mdx}',
     './components/**/*.{js,ts,jsx,tsx,mdx}',
@@ -12,11 +12,11 @@ const config: Config = {
         'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
         'gradient-conic':
           'conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))',
-        'forestbw': "url('../images/forest-bg-bw-dark.jpg')",
-        'pebblebeach': "url('../images/pebble.jpg')",
-        'tahoe': "url('../images/tahoe.jpg')",
-        'sd': "url('../images/sd.jpg')",
-        'sf': "url('../images/sf.jpg')",
+        'forestbw': "url('/images/forest-bg-bw-dark.jpg')",
+        'pebblebeach': "url('/images/pebble.jpg')",
+        'tahoe': "url('/images/tahoe.jpg')",
+        'sd': "url('/images/sd.jpg')",
+        'sf': "url('/images/sf.jpg')",
       },
       boxShadow: {
         'glass': '0 4px 30px black',
@@ -29,5 +29,4 @@ const config: Config = {
     },
   },
   plugins: [],
-}
-export default config
+} satisfies Config

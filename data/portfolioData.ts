@@ -1,12 +1,12 @@
 /* cSpell:disable */
-import frauditt from '@/images/projects/Frauddit.png'
-import EventEase from '@/images/projects/EventEase.png'
-import trippin from '@/images/projects/trippin.png'
-import autoPilot from '@/images/projects/AutoPilot.png'
-import InsightAI from '@/images/projects/InsightAI.png'
-import yahtzeeCLI from '@/images/projects/yahtzee_cli.png'
-import Yahtzee from '@/images/projects/yahtzee.png'
-import Monkey from '@/images/projects/Monkey.png'
+import frauditt from '../public/images/projects/Frauddit.png'
+import EventEase from '../public/images/projects/EventEase.png'
+import trippin from '../public/images/projects/trippin.png'
+import autoPilot from '../public/images/projects/AutoPilot.png'
+import InsightAI from '../public/images/projects/InsightAI.png'
+import yahtzeeCLI from '../public/images/projects/yahtzee_cli.png'
+import Yahtzee from '../public/images/projects/yahtzee.png'
+import Monkey from '../public/images/projects/Monkey.png'
 /* cSpell:enable */
 
 export const portfolioData = [
